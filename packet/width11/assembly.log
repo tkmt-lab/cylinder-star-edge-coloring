@@ -1,0 +1,8 @@
+empty 28044583
+free9.cnf 878381 84a1993e49fac932b624a250bbecafe9429fad49a61a829606c66c2dd6f9c8d0
+free9.lrat 8401643916 ab43c4b4d357f2832192e830f44f2a71c48940354d158b81bc4b499730594ce1
+free9.cnf: OK
+free9.lrat: OK
+selectors 2279 disjoint orbits 2279 covered partitions 47520 legal partitions 47520 missing 0 extra 0 CNF clauses checked 50282
+s VERIFIED UNSAT
+{"checker":"independent-ascii-RUP-native","empty_clause_id":28044583,"additions":27992022}

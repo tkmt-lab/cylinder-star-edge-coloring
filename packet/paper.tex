@@ -1,0 +1,239 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\pdftrailerid{}
+\hypersetup{pdftitle={The sharp circumference threshold for six-colour star edge-colourings of cylindrical grids},pdfauthor={Tatsuhiko Takimoto}}
+\newcommand{\st}{\chi'_{\mathrm{st}}}
+\newcommand{\cyl}[2]{C_{#1}\mathbin{\square}P_{#2}}
+\newcommand{\tor}[2]{C_{#1}\mathbin{\square}C_{#2}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\title{The sharp circumference threshold for six-colour\\star edge-colourings of cylindrical grids}
+\author{Tatsuhiko Takimoto}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+Every cylindrical grid of circumference at least 20 and height at least 3 has star chromatic index six. For every fixed integer height threshold of at least three, 20 is the least nonnegative integer circumference threshold. At height 12, Holub et al.\ already give six-colourings of tori at every circumference divisible by two or three \cite[Theorem~6 and Corollary~3]{grids}. Our external verification record describes two blocks at height 12 from an earlier ProbXiv colouring table. If the blocks are compatible in the sense of Lemma~2 of Holub et al., insertion and repetition cover every circumference from 36 onwards. We obtain the threshold 20 at this same height using a further width-23 construction. At circumference 19, six colours suffice through height 16, but every sufficiently tall free-ended cylinder requires seven. We prove this obstruction using overlapping bands and repeated interior row states. The first such height lies between 17 and 163 inclusive.
+\end{abstract}
+
+\section{The two thresholds}
+A star edge-colouring is a proper edge-colouring in which every simple four-edge path and every four-cycle uses at least three colours. Proper means that edges sharing a vertex receive distinct colours. Paths may have chords. Write $\st(G)$ for the smallest palette size. Restriction to any subgraph preserves a star edge-colouring \cite[Observation~1]{grids}.
+
+Let $C_m$ be a cycle of length $m$ and $P_n$ a path on $n$ vertices. The Cartesian products $\cyl mn$ and $\tor mn$ each have $mn$ vertices $(x,y)$. An edge changes one coordinate by one step in its factor and fixes the other. The column $x$ is taken modulo $m$. In the cylinder the rows are $0,\ldots,n-1$, with vertical edges only between consecutive rows. The torus also joins row $n-1$ to row $0$. All dimensions below are integers at least three.
+
+Holub, Lu\v zar, Mihalikov\'a, Mockov\v ciakov\'a and Sot\'ak ask whether there are thresholds $K_1,K_2$ such that every cylinder with $m\ge K_1$ and $n\ge K_2$ has index six \cite[Conjecture~1]{grids}. For tori their Conjecture~2 asks for a $K$ such that each $m\ge K$ admits \emph{some} height of index six. At height 12 their torus constructions cover every circumference divisible by two or three \cite[Theorem~6 and Corollary~3]{grids}. For cylinders they prove equality at these same widths for every height, and at every width for heights three through six \cite[Theorems~12, 13 and~17]{grids}. At height eight their Fig.~8(a) gives width 11. Their width-14 colouring in Fig.~8(b) contains a width-three colouring of the same height, so their Lemma~2 gives every positive width $3a+14b$ with nonnegative integer coefficients. Restriction gives height seven as well \cite[Lemma~2 and Fig.~8]{grids}. Table~1 gives the full circumference threshold and the exceptional widths treated here. The question for two arbitrarily large toroidal dimensions (their Conjecture~3) and all-height torus classifications at other widths lie outside our scope.
+
+According to our external verification record, earlier public ProbXiv material
+\cite{prob2} gives a six-colour table for $\tor{13}{12}$ whose first
+four columns close to a six-colouring of $\tor4{12}$. The record reports zero equal-colour incident
+pairs, two-coloured simple four-edge paths and two-coloured four-cycles
+in each torus. It cites a second ProbXiv page \cite{prob3} for the height-12 family at circumferences $m\ge36$. Table~2 gives the witnesses used in our own proof.
+
+If the two blocks are compatible in the sense of Lemma~2 of Holub et al.\ \cite{grids},
+repetition and insertion give every positive width
+$4a+13b$ with $a,b\ge0$ integers. The widths $36,37,38,39$ use respectively
+$b=0,1,2,3$, and adding four preserves each residue class. This gives the
+form of Conjecture~2 with $K=36$ and common height 12. Repeating vertically
+and retaining $n$ consecutive rows with free ends gives the upper bound for
+every $n\ge3$. The grid lower bound \cite[Theorem~4]{grids} gives equality,
+hence the form of Conjecture~1 with $(K_1,K_2)=(36,3)$. The same reasoning
+applies at widths 13 and 17. Within $20\le m\le35$, the widths left by this
+construction and the even widths and multiples of three are 23, 31 and 35.
+The width-23 block used below supplies all three at every cylinder height.
+
+Circumference 19 illustrates the role of the boundary. A sixteen-row cylinder admits a six-colouring even though closing the vertical boundary at any height makes six colours impossible. To obtain a cylinder obstruction, we count how far the end rows can affect a local test. The resulting bound on height suffices to determine the exact circumference threshold.
+
+\newpage
+\section{Periodic constructions}
+\begin{center}
+\small
+\begin{tabular}{@{}cllll@{}}
+\toprule
+Result & Boundary & Circumference & Height & Conclusion\\
+\midrule
+% BEGIN generated results
+\ref{torus-twelve} & Torus & $m\ge20$ & $n=12$ & 6 \\
+\ref{cylinder-upper} & Cylinder & $m\ge20$ & $n\ge3$ & 6 \\
+\ref{fixed-widths} & Cylinder & $m\in\{13,17,23,31,35\}$ & $n\ge3$ & 6 \\
+\ref{eleven} & Cylinder & $m=11$ & $3\le n\le8$ & 6 \\
+\ref{eleven} & Cylinder & $m=11$ & $n\ge9$ & 7 \\
+\ref{nineteen-short} & Cylinder & $m=19$ & $3\le N\le16$ & 6 \\
+\ref{nineteen-periodic} & Torus & $m=19$ & $n\ge3$ & 7 \\
+\ref{nineteen-free} & Cylinder & $m=19$ & $N\ge N_0$ & 7 \\
+\ref{optimal-threshold} & Cylinder & Integer $K_1\ge0$ & Fixed integer $K_2\ge3$ & $\min K_1=20$ \\
+% END generated results
+\bottomrule
+\end{tabular}
+\end{center}
+\noindent Table 1. Single-digit values in the last column give the star chromatic index. Here $N_0$ is a sufficient height at circumference 19. The first impossible height is unknown. The first row includes the even widths and multiples of three of \cite[Theorem~6 and Corollary~3]{grids}. The same widths are known at all cylinder heights, and all widths at heights 3--6 \cite[Theorems~12, 13 and~17]{grids}. At heights 7 and 8, Fig.~8(a) gives width 11, and Fig.~8(b) with Lemma~2 gives widths 17, 23, 31 and 35 \cite{grids}.
+
+Two estimates of Holub et al.\ will be used throughout. Every graph in Table~1 contains $P_5\square P_3$ on five consecutive columns and three consecutive rows, deleting closing edges when necessary. This grid has index six by the result of Omoomi and Dastjerdi \cite[Theorem~4]{grids}, giving the lower bound six (also \cite[Corollary~2]{grids} for cylinders). For the upper bound seven on a torus we use \cite[Theorem~11]{grids}, interchanging the factors if necessary. For a cylinder take the torus of the same circumference and height $t\ge\max(m,n)$, and retain the horizontal edges of $n$ consecutive rows and the vertical edges between consecutive retained rows.
+
+\begin{theorem}\label{torus-twelve}
+For every $m\ge20$, $\st(\tor m{12})=6$. Thus Conjecture~2 holds with $K=20$ and the single height $12$.
+\end{theorem}
+\begin{proof}
+Write $H_x(y)$ for the colour of the edge from $(x,y)$ to $(x+1,y)$ and $V_x(y)$ for the upward edge at $(x,y)$. A cyclic block of width $b$ \emph{contains} a width-four colouring if the first four columns close to a star-coloured torus as follows. In each row keep $V_0,\ldots,V_3$ and $H_0,H_1,H_2$, and colour the edge from column 3 back to column 0 with $H_{b-1}$. This last colour is the incoming seam of the large block. Containment in this sense permits insertion of any number of copies of the short block by \cite[Lemma~2]{grids}. Indeed, a four-edge obstruction can cross at most one seam, since even the short block spans four columns. At that seam the common prefix and incoming edge give the same local colours as a repeated block. Repetition of a single period uses \cite[Lemma~1]{grids}.
+
+With $4a=12$ and the factors exchanged, \cite[Theorem~6]{grids} gives every even width. With $3b=12$, \cite[Corollary~3]{grids} gives every width divisible by three. To cover also $m\equiv1,5\pmod6$ for $m\ge20$, use the following four progressions at height 12, with $k$ a nonnegative integer.
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item $20+4k$. Repeat a coloured block of width four horizontally $5+k$ times.
+\item $21+4k$. A width-13 witness contains a block of width four. Insert $2+k$ copies.
+\item $22+4k$. Apply \cite[Theorem~6]{grids} to $C_{4a}\square C_{2b}$ with $a=3$ and $b=11+2k$, and exchange the factors.
+\item $23+4k$. Insert $k$ copies of the contained width-four block in the width-23 witness.
+\end{itemize}
+For each block we check incident edge pairs, all four-edge paths and all four-cycles, including the horizontal four-cycles of each short block. These four progressions exhaust the integers $m\ge20$. The common lower bound gives equality.
+\end{proof}
+
+\newpage
+\section{Two periodic colourings}
+Table~2 gives both odd-width seeds used in Theorem~\ref{torus-twelve}. Within each string the column index increases from left to right, starting at zero. The last digit of $H$ closes a row, and $V$ in the last row leads back to row zero. Thus each pair of columns specifies every physical edge of its torus, including both seams.
+\begin{center}
+\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}rllll@{}}
+\toprule
+ & \multicolumn{2}{c}{Width 13} & \multicolumn{2}{c}{Width 23}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+$y$ & $H$ & $V$ & $H$ & $V$\\
+\midrule
+% BEGIN generated seeds
+0 & \texttt{0542045103542} & \texttt{1313113424013} & \texttt{15431250105413252134503} & \texttt{40214043243202140405121} \\
+1 & \texttt{5204520315204} & \texttt{2431234253431} & \texttt{23052314521345031523045} & \texttt{14141502004051212041432} \\
+2 & \texttt{0153051402153} & \texttt{4242442535042} & \texttt{35203451315230454302510} & \texttt{21432120420414321215343} \\
+3 & \texttt{1305130241305} & \texttt{3524325312524} & \texttt{40154032543025103540125} & \texttt{32323514112153434123204} \\
+4 & \texttt{0412014503412} & \texttt{5353553121053} & \texttt{05410253035401252014531} & \texttt{43204341241232043435020} \\
+5 & \texttt{4201420354201} & \texttt{2135231243135} & \texttt{21352104520145310521345} & \texttt{04040532334350202340412} \\
+6 & \texttt{0543045102543} & \texttt{1212112434012} & \texttt{15231450105213454132503} & \texttt{20412023423404120205141} \\
+7 & \texttt{5304530215304} & \texttt{3421324352421} & \texttt{43054312541325031543025} & \texttt{12121504002051414021234} \\
+8 & \texttt{0152051403152} & \texttt{4343443525043} & \texttt{35403251315430252304510} & \texttt{41234140240212341415323} \\
+9 & \texttt{1205120341205} & \texttt{2534235213534} & \texttt{20152034523045103520145} & \texttt{34343512114153232143402} \\
+10 & \texttt{0413014502413} & \texttt{5252552131052} & \texttt{05210453035201454012531} & \texttt{23402321421434023235040} \\
+11 & \texttt{4301430254301} & \texttt{3125321342125} & \texttt{41354102540125310541325} & \texttt{02020534332350404320214} \\
+% END generated seeds
+\bottomrule
+\end{tabular}
+\end{center}
+\noindent Table 2. Two height-12 tori on the palette $\{0,1,2,3,4,5\}$. The width-four block extracted from either pair uses the final digit of its own $H$ string as its seam.
+
+\subsection*{From tori to cylinders}
+\begin{corollary}\label{cylinder-upper}
+For all $m\ge20$ and all $n\ge3$, $\st(\cyl mn)=6$. In particular $(K_1,K_2)=(20,3)$ suffices in Conjecture~1.
+\end{corollary}
+\begin{proof}
+Given $n$, choose $t=\max(2,\lceil n/12\rceil)$. Repeat the colouring of Theorem~\ref{torus-twelve} vertically on $\tor m{12t}$ by \cite[Lemma~1]{grids}. All paths crossing a seam of the repetition are already covered. Keep $n$ consecutive rows, all their horizontal edges and only the vertical edges of the path through those rows. Even if $n=12t$, delete the closing edges between the two ends. Restriction gives the upper bound and $P_5\square P_3$ gives the lower bound. At heights seven and eight, the even widths, multiples of three and widths $3a+14b$ from \cite[Theorems~12--13, Fig.~8(b) and Lemma~2]{grids} already cover every $m\ge20$ except 25. Indeed, in the three residue classes modulo three the last family starts at 3, 14 and 28, respectively in classes 0, 2 and 1.
+\end{proof}
+\begin{proposition}\label{fixed-widths}
+For each $m\in\{13,17,23,31,35\}$ and every $n\ge3$, $\st(\cyl mn)=6$.
+\end{proposition}
+\begin{proof}
+At width 13 use the width-13 torus itself. At width 17 insert its contained width-four block once. Width 23 uses a different torus witness. At widths 31 and 35 insert respectively two and three copies of its width-four block. Each seed is periodic in both directions. Repeat it vertically as above and retain the horizontal cycles of $n$ consecutive rows with the vertical edges between successive rows. The grid lower bound gives equality. All five widths were known at heights three through six \cite[Theorem~17]{grids}. At heights seven and eight, \cite[Fig.~8(b) and Lemma~2]{grids} give $17=14+3$, $23=14+9$, $31=28+3$ and $35=14+21$. Width 13 lies outside that family and its height-12 seed supplies these heights too.
+\end{proof}
+
+\newpage
+\section{Finite cylinders at widths eleven and nineteen}
+\begin{proposition}\label{eleven}
+At circumference 11 the cylinder has index six for $3\le n\le8$ and seven for every $n\ge9$.
+\end{proposition}
+\begin{proof}
+Holub et al.\ give a six-colouring of the free-ended cylinder $\cyl{11}8$ \cite[Fig.~8(a) and Table~3]{grids}. Restricting its rows and applying \cite[Corollary~2]{grids} gives equality at heights three through eight. At height nine the free-ended graph has 187 edges. To encode a six-colouring, choose exactly one colour on each edge and impose properness. For two successive edges $uv,vw$ of colours $a,b$, forbid the simultaneous presence of a $b$-edge at $u$ and an $a$-edge at $w$. Such edges give an alternating four-edge path or, if their outer ends coincide, a four-cycle. Every forbidden configuration has such a middle pair. The end rows have just their actual incident edges.
+
+One encoding adds the implied partial matching of equal colours between incident edge sets at adjacent vertices. The resulting free-boundary formula has 5,973 variables and 66,710 clauses. Its LRAT refutation was accepted by the verified checker cake\_lpr. A second encoding covers the central row by 2,279 representatives under rotations, reflection and global colour permutations. The representatives cover all 47,520 admissible colour partitions of the row. Each case refutation yields the negation of its selector. Together with the clause requiring at least one selector these give the empty clause on the complete formula, checked both by cake\_lpr and by an independent reverse unit propagation checker. Hence a taller six-colouring would restrict to an impossible nine-row colouring. Restricting the seven-colouring from Section~2 gives the opposite inequality.
+\end{proof}
+
+\begin{proposition}\label{nineteen-short}
+For each $3\le N\le16$, $\st(\cyl{19}N)=6$.
+\end{proposition}
+\begin{proof}
+A free-ended height-14 witness supplies all heights from 3 through 14 by restriction. Equality at heights three through six was proved in \cite[Theorem~17]{grids}. At heights seven and eight, width 19 lies outside the family from \cite[Fig.~8(b) and Lemma~2]{grids}, since $19$ has no representation $3a+14b$ with nonnegative integer coefficients. A separate height-16 witness supplies heights 16 and 15. For height 15 retain the entire fifteenth horizontal cycle and discard its outgoing vertical edges. The finite checks below count paths up to reversal and cycles up to rotation and reversal. All colourings are proper, with zero two-coloured configurations in either column. Each witness and each indicated restriction attains the common lower bound of six.
+\end{proof}
+
+\begin{center}
+\begin{tabular}{@{}rrrr@{}}
+\toprule
+Height & Edges & Simple four-edge paths & Four-cycles\\
+\midrule
+% BEGIN generated witnesses
+14 & 513 & 11,590 & 247 \\
+15 & 551 & 12,540 & 266 \\
+16 & 589 & 13,490 & 285 \\
+% END generated witnesses
+\bottomrule
+\end{tabular}
+\end{center}
+\noindent Table 3. Exhaustive checks of the three free-ended colourings used at circumference 19.
+
+\newpage
+\section{The overlap graph at circumference nineteen}
+\begin{theorem}\label{nineteen-periodic}
+For every $n\ge3$, $\tor{19}n$ admits no six-colour star edge-colouring and has star chromatic index seven.
+\end{theorem}
+\begin{proof}
+Lift a hypothetical torus colouring to the square lattice. A two-coloured nonbacktracking four-step walk would project to one of the same kind because the covering is locally bijective. A repeat at distance two would be backtracking. A repeat at distance three would bring the first and third edges of an alternating triple, which have the same colour, together at a vertex. Properness excludes this. Thus the projected obstruction would be a simple path or a four-cycle. This also justifies the lift when $n=3$ or $4$.
+
+Enumerate properly star-coloured rectangular windows up to one permutation of the six colours. Visit edges in a fixed order, branching on each previously used colour and the next unused name. Discard a branch when it completes a forbidden pair, path or cycle. Build rectangles up to $5\times5$ by extension or by joining smaller rectangles one row or column apart. Match the colours throughout the overlap, try every bijection on unused colours and recheck the union. Before imposing a horizontal period, transposition gives the same tests in the other orientation. Repeatedly delete a window missing an overlapping neighbour in any of the four directions. Every window of a lifted torus survives, since its actual neighbours provide all four supports.
+
+For horizontal period 19, regard a $5\times5$ window as an edge from its left four columns to its right four. Overlap names are ordered by first appearance. Across an edge transport names using the two orders, trying all completions on unused colours. A genuine period gives a 19-step closed walk returning every actual colour to itself. Demand successively the return of the empty tuple, one distinguished name, and an ordered pair, alternating the tests with neighbour deletion. These necessary tests leave 332 candidate windows.
+
+Choose a first window and fix its colour names. Extend around the full circumference with coordinates modulo 19, retaining the actual edge colours on every overlap, including the closing seam. After 19 placements canonicalize the entire five-row band by a single colour permutation, keeping the starting column fixed. Every band of a true colouring follows one of these branches. An independent count uses four-column overlaps together with permutations of the palette. Each surviving overlap uses all six colours, so its transport is unique. Counting 19-step returns with identity permutation gives the same 25,878 bands as direct enumeration.
+
+Form a directed graph whose edge for a band runs from its first four rows to its last four. Each endpoint is canonicalized across the full circumference, by a single colour permutation with all column positions fixed. Consecutive bands of a true colouring therefore give a walk. In the torus it closes after $n$ steps. Topological deletion removes all 39,140 vertices of this graph of 25,878 distinct edges. In topological order, assign each source rank zero and each other vertex one plus the maximum rank of its predecessors. The largest rank is six, the length in edges of a longest path. A second check asks for a nonempty set of vertices in which each vertex has a successor in the set. In a finite graph such a set exists precisely when the graph contains a directed cycle. A checked refutation of this condition confirms acyclicity. Hence the required closed walk cannot exist. Theorem~11 of \cite{grids} now gives equality with seven. At heights 3, 5, 6 and 7 this value also follows by exchanging the factors in \cite[Theorems~5, 8, 9 and~10]{grids}.
+\end{proof}
+
+\newpage
+\section{Distance from a free end}
+\begin{theorem}\label{nineteen-free}
+There exists an integer $N_0\ge3$ such that for every $N\ge N_0$, $\cyl{19}N$ admits no six-colour star edge-colouring and has index seven.
+\end{theorem}
+\begin{proof}
+Keep four consecutive rows with their actual edge colours and a fixed column origin. There are finitely many such states. In a sufficiently tall six-coloured cylinder some state repeats at two starting rows at least five rows apart (sample blocks at intervals of five). Repeat the segment between their starting rows periodically. Every forbidden configuration spans at most five consecutive rows. Across the new seam its colours occur in the original cylinder, since the next four rows agree with the first four. This would six-colour a torus of circumference 19, contrary to Theorem~\ref{nineteen-periodic}. Restricting the torus colouring of \cite[Theorem~11]{grids} gives the matching upper bound.
+\end{proof}
+\paragraph{A sufficient height from the window enumeration.}
+Unroll the cylinder horizontally. We must account for windows near its ends, where a vertical neighbour may be missing. Initially, a window in a genuine colouring passes the local tests. Suppose $r$ rows of clearance above and below a window suffice for a test. Joining subwindows within it costs no extra rows. One synchronous generation of neighbour deletion needs at most $r+1$, since a neighbour is displaced vertically by at most one. Before imposing period 19 we can use a square margin of this thickness for transposed tests. Horizontal clearance is unlimited in the lift. The 19-step tests stay within the same five rows.
+
+The nonempty deletion generations before the period tests number $0+1+10+44+3=58$ for windows of sizes $3\times3$, $4\times3$, $4\times4$, $5\times4$, $5\times5$, respectively. Deletions interleaved with the three tuple tests add $7+10+1=18$ generations. Thus a margin of 76 rows at each end suffices for the full band enumeration. The central $H=N-152$ rows, when $H\ge5$, give $H-4$ successive five-row bands and hence a directed walk with $H-4$ edges. For $N\ge163$ this is at least seven edges, impossible in the acyclic graph of longest path six. Restricting a seven-colouring of a sufficiently tall torus gives equality.
+
+By Proposition~\ref{nineteen-short}, height 16 still admits six colours. A taller free-ended colouring always restricts to a shorter one. Writing $N_{\min}$ for the first impossible free height, we obtain $17\le N_{\min}\le163$. The upper endpoint is a sufficient height from the window calculation alone. The value of $N_{\min}$ remains unknown.
+
+\begin{corollary}\label{optimal-threshold}
+Fix a finite integer $K_2\ge3$. Among nonnegative integers $K_1$, the least for which every cylinder with $m\ge K_1$ and $n\ge K_2$ has index six is 20.
+\end{corollary}
+\begin{proof}
+Choose a sufficient height $N_0$ from Theorem~\ref{nineteen-free}. If $K_1\le19$, take $m=19$ and $N=\max(K_2,N_0)$. Both dimensions meet the proposed thresholds and Theorem~\ref{nineteen-free} gives index seven. Conversely, for this same $K_2$, every $m\ge20$ and $N\ge K_2$ admits the six-colouring of Corollary~\ref{cylinder-upper}, since $N\ge3$. The subgraph $P_5\square P_3$ requires six colours by \cite[Theorem~4]{grids}. Hence 20 attains the minimum.
+\end{proof}
+
+\paragraph{Computational evidence.}
+The six-colour upper bounds of Theorem~\ref{torus-twelve} and Corollary~\ref{cylinder-upper} also have Lean proofs. For circumference 11, the free-boundary obstruction uses checked LRAT certificates. At circumference 19 a separate enumeration of vertex stars gives 64 bands whose graph has no four-edge walk. Together with repetition of interior row states it also excludes all sufficiently tall free cylinders. The window enumeration supplies the covering graph and its path bound. A certificate for the resulting cycle test was checked by cake\_lpr and by reverse unit propagation. The accompanying English reproducibility appendix identifies the colourings, formulas, certificates and commands for these checks.
+
+\paragraph{Methods and authorship.}
+The questions, repetition and insertion lemmas, and palette bounds of Holub et al.\ provide the foundation for these arguments. An AI-assisted search found colourings at heights 15 and 16 for circumference 19. The height-15 colouring checked in Table~3 is the restriction of the sixteen-row witness. AI tools assisted with implementation and checking of the finite computations. Claude reviewed the scope of the width-19 conclusion. Codex drafted and revised the manuscript, generated its tables and tested the reproduction commands. Tatsuhiko Takimoto takes responsibility for the text and its mathematical claims.
+
+\begin{thebibliography}{1}
+\bibitem{grids}
+P.~Holub, B.~Lu\v zar, E.~Mihalikov\'a, M.~Mockov\v ciakov\'a and R.~Sot\'ak.
+Star edge-coloring of square grids.
+\emph{Applied Mathematics and Computation} \textbf{392} (2021), 125741.
+\href{https://doi.org/10.1016/j.amc.2020.125741}{doi:10.1016/j.amc.2020.125741}.
+Numbering follows \href{https://arxiv.org/abs/2005.02864v2}{arXiv:2005.02864v2}.
+\bibitem{prob2}
+ProbXiv, public problem page 2 and associated contributions (unrefereed).
+\url{https://probxiv.com/problems/star-edge-coloring-of-square-grids-2}.
+According to our external verification record, which cites this page for
+the colouring table, the displayed date recorded for the earlier material
+is 2026-08-17. Direct retrieval attempted 2026-11-30 (HTTP 402,
+deployment disabled).
+
+\bibitem{prob3}
+ProbXiv, public problem page 3 and associated contributions (unrefereed).
+\url{https://probxiv.com/problems/star-edge-coloring-of-square-grids-3}.
+Our external verification record cites this page for the height-12 family
+at circumferences $m\ge36$. Direct retrieval attempted 2026-11-30
+(HTTP 402, deployment disabled). The record gives no separate dates
+or bylines for the two contributions.
+\end{thebibliography}
+\end{document}

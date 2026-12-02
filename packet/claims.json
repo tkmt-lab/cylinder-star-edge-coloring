@@ -1,0 +1,810 @@
+{
+  "claims": [
+    {
+      "id": "torus-twelve",
+      "statement": "For every m ≥ 20, χ′st(C_m □ C_12) = 6. Conjecture 2 admits K=20 and a common existential height 12.",
+      "rows": [
+        {
+          "quantifiers": "Every integer k ≥ 0, m=20+4k, height 12.",
+          "graph": {
+            "horizontal_cycle_vertices": "m",
+            "vertical_factor": "cycle",
+            "vertical_vertices": "12",
+            "product_vertices": "m × 12",
+            "horizontal_boundary": "periodic",
+            "vertical_boundary": "periodic"
+          },
+          "conclusion": "χ′st = 6",
+          "upper_bound": "Repeat the width-4 block 5+k times by Lemma 1.",
+          "lower_bound": "Holub et al., Corollary 2 on the cylinder (also a subgraph of the torus), or Theorem 4 on the five consecutive columns and three rows spanning a copy of P5 □ P3 after extra edges are deleted.",
+          "evidence": [
+            "witnesses/w4.txt",
+            "witnesses/w13.txt",
+            "witnesses/w21.txt",
+            "witnesses/w22.txt",
+            "witnesses/w23.txt",
+            "formal/Upper20.lean",
+            "formal/build-record.txt",
+            "reviews/seeds.md",
+            "reviews/progressions.md"
+          ],
+          "evidence_roles": "The torus construction in this row and the torus component of upper_ge20 give six colours at height 12. Holub et al., Theorem 6 and Corollary 3 already give this height at widths divisible by two or three. The grid lower bound gives equality."
+        },
+        {
+          "quantifiers": "Every integer k ≥ 0, m=21+4k, height 12.",
+          "graph": {
+            "horizontal_cycle_vertices": "m",
+            "vertical_factor": "cycle",
+            "vertical_vertices": "12",
+            "product_vertices": "m × 12",
+            "horizontal_boundary": "periodic",
+            "vertical_boundary": "periodic"
+          },
+          "conclusion": "χ′st = 6",
+          "upper_bound": "Use the verified width-21 block containing width 4. Insert k copies of the short block by Lemma 2. The paper uses the alternative width 13 + (2+k)·4, with the short block extracted from width 13.",
+          "lower_bound": "Holub et al., Corollary 2 on the cylinder (also a subgraph of the torus), or Theorem 4 on the five consecutive columns and three rows spanning a copy of P5 □ P3 after extra edges are deleted.",
+          "evidence": [
+            "witnesses/w21.txt",
+            "witnesses/w4.txt",
+            "witnesses/w13.txt",
+            "witnesses/w22.txt",
+            "witnesses/w23.txt",
+            "formal/Upper20.lean",
+            "formal/build-record.txt",
+            "reviews/seeds.md",
+            "reviews/progressions.md"
+          ],
+          "evidence_roles": "The torus construction in this row and the torus component of upper_ge20 give six colours at height 12. Holub et al., Theorem 6 and Corollary 3 already give this height at widths divisible by two or three. The grid lower bound gives equality."
+        },
+        {
+          "quantifiers": "Every integer k ≥ 0, m=22+4k, height 12.",
+          "graph": {
+            "horizontal_cycle_vertices": "m",
+            "vertical_factor": "cycle",
+            "vertical_vertices": "12",
+            "product_vertices": "m × 12",
+            "horizontal_boundary": "periodic",
+            "vertical_boundary": "periodic"
+          },
+          "conclusion": "χ′st = 6",
+          "upper_bound": "Apply Theorem 6 to C_(4a) □ C_(2b) with a=3 and b=11+2k, then exchange factors. Alternatively, insert k copies of the included width-4 block into the verified width-22 block by Lemma 2.",
+          "lower_bound": "Holub et al., Corollary 2 on the cylinder (also a subgraph of the torus), or Theorem 4 on the five consecutive columns and three rows spanning a copy of P5 □ P3 after extra edges are deleted.",
+          "evidence": [
+            "witnesses/w22.txt",
+            "witnesses/w4.txt",
+            "witnesses/w13.txt",
+            "witnesses/w21.txt",
+            "witnesses/w23.txt",
+            "formal/Upper20.lean",
+            "formal/build-record.txt",
+            "reviews/seeds.md",
+            "reviews/progressions.md"
+          ],
+          "evidence_roles": "The torus construction in this row and the torus component of upper_ge20 give six colours at height 12. Holub et al., Theorem 6 and Corollary 3 already give this height at widths divisible by two or three. The grid lower bound gives equality."
+        },
+        {
+          "quantifiers": "Every integer k ≥ 0, m=23+4k, height 12.",
+          "graph": {
+            "horizontal_cycle_vertices": "m",
+            "vertical_factor": "cycle",
+            "vertical_vertices": "12",
+            "product_vertices": "m × 12",
+            "horizontal_boundary": "periodic",
+            "vertical_boundary": "periodic"
+          },
+          "conclusion": "χ′st = 6",
+          "upper_bound": "Start with the width-23 block containing width 4 and insert k copies of the short block by Lemma 2.",
+          "lower_bound": "Holub et al., Corollary 2 on the cylinder (also a subgraph of the torus), or Theorem 4 on the five consecutive columns and three rows spanning a copy of P5 □ P3 after extra edges are deleted.",
+          "evidence": [
+            "witnesses/w23.txt",
+            "witnesses/w4.txt",
+            "witnesses/w13.txt",
+            "witnesses/w21.txt",
+            "witnesses/w22.txt",
+            "formal/Upper20.lean",
+            "formal/build-record.txt",
+            "reviews/seeds.md",
+            "reviews/progressions.md"
+          ],
+          "evidence_roles": "The torus construction in this row and the torus component of upper_ge20 give six colours at height 12. Holub et al., Theorem 6 and Corollary 3 already give this height at widths divisible by two or three. The grid lower bound gives equality."
+        }
+      ],
+      "paper_location": "Theorem 1, §2",
+      "evidence": [
+        "witnesses/w4.txt",
+        "witnesses/w13.txt",
+        "witnesses/w21.txt",
+        "witnesses/w22.txt",
+        "witnesses/w23.txt",
+        "formal/Upper20.lean",
+        "formal/build-record.txt",
+        "formal/acceptance.json"
+      ],
+      "verification_reports": [
+        "reviews/seeds.md",
+        "reviews/progressions.md"
+      ],
+      "scope_cross_references": [
+        "reviews/windows.md",
+        "reviews/stars.md"
+      ],
+      "verdict": "The seed check covers width 13, the contained four-column block and the earlier sufficient range starting at 36. The four progressions and the torus part of upper_ge20 cover every width from 20. Theorem 4 of Holub et al. supplies the subgraph lower bound. Both width-19 blind reports concern the obstruction used for Conjecture 1; Conjecture 2 uses only sufficiency."
+    },
+    {
+      "id": "cylinder-upper",
+      "statement": "For all m ≥ 20 and n ≥ 3, χ′st(C_m □ P_n) = 6. Thus (20,3) suffices in Conjecture 1.",
+      "rows": [
+        {
+          "quantifiers": "Every integer k ≥ 0, m=20+4k, every integer n ≥ 3.",
+          "graph": {
+            "horizontal_cycle_vertices": "m",
+            "vertical_factor": "path",
+            "vertical_vertices": "n",
+            "product_vertices": "m × n",
+            "horizontal_boundary": "periodic",
+            "vertical_boundary": "free"
+          },
+          "conclusion": "χ′st = 6",
+          "upper_bound": "Repeat the width-4 block 5+k times by Lemma 1. Apply Lemma 1 vertically to period 12 with t=max(2,ceil(n/12)), then keep n consecutive rows and only the n−1 inter-row layers (Observation 1).",
+          "lower_bound": "Holub et al., Corollary 2 on the cylinder (also a subgraph of the torus), or Theorem 4 on the five consecutive columns and three rows spanning a copy of P5 □ P3 after extra edges are deleted.",
+          "evidence": [
+            "witnesses/w4.txt",
+            "witnesses/w13.txt",
+            "witnesses/w23.txt",
+            "formal/Upper20.lean",
+            "formal/build-record.txt",
+            "reviews/progressions.md",
+            "reviews/seeds.md"
+          ],
+          "evidence_roles": "Vertical repetition of the height-12 torus and restriction to complete horizontal cycles give six colours, as does the cylinder component of upper_ge20. Holub et al., Theorems 12 and 13 cover the even widths and multiples of three at every height. The grid lower bound gives equality."
+        },
+        {
+          "quantifiers": "Every integer k ≥ 0, m=21+4k, every integer n ≥ 3.",
+          "graph": {
+            "horizontal_cycle_vertices": "m",
+            "vertical_factor": "path",
+            "vertical_vertices": "n",
+            "product_vertices": "m × n",
+            "horizontal_boundary": "periodic",
+            "vertical_boundary": "free"
+          },
+          "conclusion": "χ′st = 6",
+          "upper_bound": "Use the verified width-21 block containing width 4. Insert k copies of the short block by Lemma 2. Apply Lemma 1 vertically to period 12 with t=max(2,ceil(n/12)), then keep n consecutive rows and only the n−1 inter-row layers (Observation 1). The paper uses the alternative width 13 + (2+k)·4, with the short block extracted from width 13.",
+          "lower_bound": "Holub et al., Corollary 2 on the cylinder (also a subgraph of the torus), or Theorem 4 on the five consecutive columns and three rows spanning a copy of P5 □ P3 after extra edges are deleted.",
+          "evidence": [
+            "witnesses/w21.txt",
+            "witnesses/w4.txt",
+            "witnesses/w13.txt",
+            "witnesses/w23.txt",
+            "formal/Upper20.lean",
+            "formal/build-record.txt",
+            "reviews/progressions.md",
+            "reviews/seeds.md"
+          ],
+          "evidence_roles": "Vertical repetition of the height-12 torus and restriction to complete horizontal cycles give six colours, as does the cylinder component of upper_ge20. Holub et al., Theorems 12 and 13 cover the even widths and multiples of three at every height. The grid lower bound gives equality."
+        },
+        {
+          "quantifiers": "Every integer k ≥ 0, m=22+4k, every integer n ≥ 3.",
+          "graph": {
+            "horizontal_cycle_vertices": "m",
+            "vertical_factor": "path",
+            "vertical_vertices": "n",
+            "product_vertices": "m × n",
+            "horizontal_boundary": "periodic",
+            "vertical_boundary": "free"
+          },
+          "conclusion": "χ′st = 6",
+          "upper_bound": "Apply Theorem 6 to C_(4a) □ C_(2b) with a=3 and b=11+2k, then exchange factors. Alternatively, insert k copies of the included width-4 block into the verified width-22 block by Lemma 2. Apply Lemma 1 vertically to period 12 with t=max(2,ceil(n/12)), then keep n consecutive rows and only the n−1 inter-row layers (Observation 1).",
+          "lower_bound": "Holub et al., Corollary 2 on the cylinder (also a subgraph of the torus), or Theorem 4 on the five consecutive columns and three rows spanning a copy of P5 □ P3 after extra edges are deleted.",
+          "evidence": [
+            "witnesses/w22.txt",
+            "witnesses/w4.txt",
+            "witnesses/w13.txt",
+            "witnesses/w23.txt",
+            "formal/Upper20.lean",
+            "formal/build-record.txt",
+            "reviews/progressions.md",
+            "reviews/seeds.md"
+          ],
+          "evidence_roles": "Vertical repetition of the height-12 torus and restriction to complete horizontal cycles give six colours, as does the cylinder component of upper_ge20. Holub et al., Theorems 12 and 13 cover the even widths and multiples of three at every height. The grid lower bound gives equality."
+        },
+        {
+          "quantifiers": "Every integer k ≥ 0, m=23+4k, every integer n ≥ 3.",
+          "graph": {
+            "horizontal_cycle_vertices": "m",
+            "vertical_factor": "path",
+            "vertical_vertices": "n",
+            "product_vertices": "m × n",
+            "horizontal_boundary": "periodic",
+            "vertical_boundary": "free"
+          },
+          "conclusion": "χ′st = 6",
+          "upper_bound": "Start with the width-23 block containing width 4 and insert k copies of the short block by Lemma 2. Apply Lemma 1 vertically to period 12 with t=max(2,ceil(n/12)), then keep n consecutive rows and only the n−1 inter-row layers (Observation 1).",
+          "lower_bound": "Holub et al., Corollary 2 on the cylinder (also a subgraph of the torus), or Theorem 4 on the five consecutive columns and three rows spanning a copy of P5 □ P3 after extra edges are deleted.",
+          "evidence": [
+            "witnesses/w23.txt",
+            "witnesses/w4.txt",
+            "witnesses/w13.txt",
+            "formal/Upper20.lean",
+            "formal/build-record.txt",
+            "reviews/progressions.md",
+            "reviews/seeds.md"
+          ],
+          "evidence_roles": "Vertical repetition of the height-12 torus and restriction to complete horizontal cycles give six colours, as does the cylinder component of upper_ge20. Holub et al., Theorems 12 and 13 cover the even widths and multiples of three at every height. The grid lower bound gives equality."
+        }
+      ],
+      "depends_on": [
+        "torus-twelve"
+      ],
+      "paper_location": "Corollary 2, §3",
+      "evidence": [
+        "witnesses/w13.txt",
+        "witnesses/w23.txt",
+        "formal/Upper20.lean",
+        "formal/build-record.txt",
+        "formal/acceptance.json"
+      ],
+      "verification_reports": [
+        "reviews/progressions.md",
+        "reviews/seeds.md"
+      ],
+      "scope_cross_references": [
+        "reviews/windows.md",
+        "reviews/stars.md"
+      ],
+      "verdict": "Repeat the height-12 tori and restrict to consecutive rows; the cylinder part of upper_ge20 proves the six-colour upper bound. Holub et al., Theorem 4 gives equality. Both blind width-19 reports are used only for the optimality step in Corollary 8."
+    },
+    {
+      "id": "fixed-widths",
+      "statement": "For m ∈ {13,17,23,31,35} and every n ≥ 3, χ′st(C_m □ P_n) = 6.",
+      "rows": [
+        {
+          "quantifiers": "m=13, every integer n ≥ 3.",
+          "graph": {
+            "horizontal_cycle_vertices": "13",
+            "vertical_factor": "path",
+            "vertical_vertices": "n",
+            "product_vertices": "13 × n",
+            "horizontal_boundary": "periodic",
+            "vertical_boundary": "free"
+          },
+          "conclusion": "χ′st = 6",
+          "upper_bound": "Use the width-13 toroidal witness at height 12. Apply Lemma 1 vertically to period 12 with t=max(2,ceil(n/12)), then keep n consecutive rows and only the n−1 inter-row layers (Observation 1).",
+          "lower_bound": "Holub et al., Corollary 2 on the cylinder (also a subgraph of the torus), or Theorem 4 on the five consecutive columns and three rows spanning a copy of P5 □ P3 after extra edges are deleted.",
+          "evidence": [
+            "witnesses/w13.txt",
+            "witnesses/w23.txt",
+            "witnesses/w31.txt",
+            "witnesses/w35.txt",
+            "formal/Upper20.lean",
+            "reviews/seeds.md",
+            "reviews/progressions.md"
+          ],
+          "evidence_roles": "The height-12 seed closes both coordinates. Repetition followed by restriction keeps each horizontal cycle and gives the free vertical boundary recorded in this row. The published grid bound gives equality."
+        },
+        {
+          "quantifiers": "m=17, every integer n ≥ 3.",
+          "graph": {
+            "horizontal_cycle_vertices": "17",
+            "vertical_factor": "path",
+            "vertical_vertices": "n",
+            "product_vertices": "17 × n",
+            "horizontal_boundary": "periodic",
+            "vertical_boundary": "free"
+          },
+          "conclusion": "χ′st = 6",
+          "upper_bound": "Form one 4-column and one 13-column block from the same width-13 witness. Lemma 2 closes their 17-column period. Apply Lemma 1 vertically to period 12 with t=max(2,ceil(n/12)), then keep n consecutive rows and only the n−1 inter-row layers (Observation 1).",
+          "lower_bound": "Holub et al., Corollary 2 on the cylinder (also a subgraph of the torus), or Theorem 4 on the five consecutive columns and three rows spanning a copy of P5 □ P3 after extra edges are deleted.",
+          "evidence": [
+            "witnesses/w13.txt",
+            "witnesses/w23.txt",
+            "witnesses/w31.txt",
+            "witnesses/w35.txt",
+            "formal/Upper20.lean",
+            "reviews/seeds.md",
+            "reviews/progressions.md"
+          ],
+          "evidence_roles": "The height-12 seed closes both coordinates. Repetition followed by restriction keeps each horizontal cycle and gives the free vertical boundary recorded in this row. The published grid bound gives equality."
+        },
+        {
+          "quantifiers": "m=23, every integer n ≥ 3.",
+          "graph": {
+            "horizontal_cycle_vertices": "23",
+            "vertical_factor": "path",
+            "vertical_vertices": "n",
+            "product_vertices": "23 × n",
+            "horizontal_boundary": "periodic",
+            "vertical_boundary": "free"
+          },
+          "conclusion": "χ′st = 6",
+          "upper_bound": "Use the stored width-23 toroidal witness. Apply Lemma 1 vertically to period 12 with t=max(2,ceil(n/12)), then keep n consecutive rows and only the n−1 inter-row layers (Observation 1).",
+          "lower_bound": "Holub et al., Corollary 2 on the cylinder (also a subgraph of the torus), or Theorem 4 on the five consecutive columns and three rows spanning a copy of P5 □ P3 after extra edges are deleted.",
+          "evidence": [
+            "witnesses/w23.txt",
+            "witnesses/w13.txt",
+            "witnesses/w31.txt",
+            "witnesses/w35.txt",
+            "formal/Upper20.lean",
+            "reviews/seeds.md",
+            "reviews/progressions.md"
+          ],
+          "evidence_roles": "The height-12 seed closes both coordinates. Repetition followed by restriction keeps each horizontal cycle and gives the free vertical boundary recorded in this row. The published grid bound gives equality."
+        },
+        {
+          "quantifiers": "m=31, every integer n ≥ 3.",
+          "graph": {
+            "horizontal_cycle_vertices": "31",
+            "vertical_factor": "path",
+            "vertical_vertices": "n",
+            "product_vertices": "31 × n",
+            "horizontal_boundary": "periodic",
+            "vertical_boundary": "free"
+          },
+          "conclusion": "χ′st = 6",
+          "upper_bound": "Use Lemma 2 on 23+2·4. The literal gluing matches the width-31 witness. Apply Lemma 1 vertically to period 12 with t=max(2,ceil(n/12)), then keep n consecutive rows and only the n−1 inter-row layers (Observation 1).",
+          "lower_bound": "Holub et al., Corollary 2 on the cylinder (also a subgraph of the torus), or Theorem 4 on the five consecutive columns and three rows spanning a copy of P5 □ P3 after extra edges are deleted.",
+          "evidence": [
+            "witnesses/w23.txt",
+            "witnesses/w4.txt",
+            "witnesses/w31.txt",
+            "witnesses/w13.txt",
+            "witnesses/w35.txt",
+            "formal/Upper20.lean",
+            "reviews/seeds.md",
+            "reviews/progressions.md"
+          ],
+          "evidence_roles": "The height-12 seed closes both coordinates. Repetition followed by restriction keeps each horizontal cycle and gives the free vertical boundary recorded in this row. The published grid bound gives equality."
+        },
+        {
+          "quantifiers": "m=35, every integer n ≥ 3.",
+          "graph": {
+            "horizontal_cycle_vertices": "35",
+            "vertical_factor": "path",
+            "vertical_vertices": "n",
+            "product_vertices": "35 × n",
+            "horizontal_boundary": "periodic",
+            "vertical_boundary": "free"
+          },
+          "conclusion": "χ′st = 6",
+          "upper_bound": "Use Lemma 2 on 23+3·4. The literal gluing matches the width-35 witness. Apply Lemma 1 vertically to period 12 with t=max(2,ceil(n/12)), then keep n consecutive rows and only the n−1 inter-row layers (Observation 1).",
+          "lower_bound": "Holub et al., Corollary 2 on the cylinder (also a subgraph of the torus), or Theorem 4 on the five consecutive columns and three rows spanning a copy of P5 □ P3 after extra edges are deleted.",
+          "evidence": [
+            "witnesses/w23.txt",
+            "witnesses/w4.txt",
+            "witnesses/w35.txt",
+            "witnesses/w13.txt",
+            "witnesses/w31.txt",
+            "formal/Upper20.lean",
+            "reviews/seeds.md",
+            "reviews/progressions.md"
+          ],
+          "evidence_roles": "The height-12 seed closes both coordinates. Repetition followed by restriction keeps each horizontal cycle and gives the free vertical boundary recorded in this row. The published grid bound gives equality."
+        }
+      ],
+      "paper_location": "Proposition 3, §3",
+      "evidence": [
+        "witnesses/w13.txt",
+        "witnesses/w23.txt",
+        "witnesses/w31.txt",
+        "witnesses/w35.txt",
+        "formal/Upper20.lean",
+        "formal/acceptance.json"
+      ],
+      "verification_reports": [
+        "reviews/seeds.md",
+        "reviews/progressions.md"
+      ],
+      "verdict": "The first verification covers widths 13 and 17. The second checks the width-23 seed and its extensions to 31 and 35. Vertical repetition, restriction and the published grid lower bound give equality."
+    },
+    {
+      "id": "eleven",
+      "statement": "At circumference 11 the index is 6 for heights 3–8 and 7 for every height from 9 onward.",
+      "rows": [
+        {
+          "quantifiers": "Every integer n with 3 ≤ n ≤ 8.",
+          "graph": {
+            "horizontal_cycle_vertices": "11",
+            "vertical_factor": "path",
+            "vertical_vertices": "n",
+            "product_vertices": "11 × n",
+            "horizontal_boundary": "periodic",
+            "vertical_boundary": "free"
+          },
+          "conclusion": "χ′st = 6",
+          "upper_bound": "The stored 11 × 8 colouring has horizontal cycles and free vertical ends. Restrict to n consecutive complete rows. Holub et al., Fig. 8(a) already gives this dimension.",
+          "lower_bound": "Holub et al., Corollary 2 on the cylinder (also a subgraph of the torus), or Theorem 4 on the five consecutive columns and three rows spanning a copy of P5 □ P3 after extra edges are deleted.",
+          "evidence": [
+            "width11/free9.cnf",
+            "width11/verdicts.json",
+            "width11/representatives.jsonl.gz",
+            "width11/matching.check.txt",
+            "witnesses/vertex_cnf.py",
+            "reviews/progressions.md",
+            "witnesses/p8.txt"
+          ]
+        },
+        {
+          "quantifiers": "Every integer n ≥ 9.",
+          "graph": {
+            "horizontal_cycle_vertices": "11",
+            "vertical_factor": "path",
+            "vertical_vertices": "n",
+            "product_vertices": "11 × n",
+            "horizontal_boundary": "periodic",
+            "vertical_boundary": "free"
+          },
+          "conclusion": "χ′st = 7",
+          "upper_bound": "Holub et al., Theorem 11 on C_m □ C_t for t=max(m,height). By Observation 1 keep exactly the required consecutive rows and the path edges, dropping the vertical seam when t=height.",
+          "lower_bound": "A coloring with at most six colors restricts to C11 □ P9. The independent matching formula forbids it. The separate selector formula covers all 47,520 legal partitions with 2,279 representative selectors and ends in the empty clause.",
+          "evidence": [
+            "witnesses/vertex_cnf.py",
+            "width11/free9.cnf",
+            "width11/audit_rings.py",
+            "width11/free-cases.jsonl.gz",
+            "width11/parts.sha256",
+            "width11/representatives.jsonl.gz",
+            "width11/free9.sha256",
+            "width11/verdicts.json",
+            "width11/matching.check.txt",
+            "reviews/progressions.md",
+            "width11/assembly.log",
+            "width11/independent.log"
+          ]
+        }
+      ],
+      "paper_location": "Proposition 4, §4",
+      "evidence": [
+        "width11/free9.cnf",
+        "width11/verdicts.json",
+        "width11/representatives.jsonl.gz",
+        "width11/matching.check.txt",
+        "witnesses/vertex_cnf.py",
+        "witnesses/p8.txt",
+        "width11/assembly.log",
+        "width11/independent.log"
+      ],
+      "verification_reports": [
+        "reviews/progressions.md"
+      ],
+      "verdict": "Independent matching-CNF refutation and a checked selector proof exclude height nine. Larger free heights contain that cylinder. Fig. 8(a), the grid lower bound and Theorem 11 of Holub et al. provide the remaining bounds."
+    },
+    {
+      "id": "nineteen-short",
+      "statement": "At circumference 19 the cylinder has index 6 for every height from 3 through 16.",
+      "rows": [
+        {
+          "quantifiers": "Every integer N with 3 ≤ N ≤ 14.",
+          "graph": {
+            "horizontal_cycle_vertices": "19",
+            "vertical_factor": "path",
+            "vertical_vertices": "N",
+            "product_vertices": "19 × N",
+            "horizontal_boundary": "periodic",
+            "vertical_boundary": "free"
+          },
+          "conclusion": "χ′st = 6",
+          "upper_bound": "Restrict the stored free height-14 witness to N consecutive rows.",
+          "lower_bound": "Holub et al., Corollary 2 on the cylinder (also a subgraph of the torus), or Theorem 4 on the five consecutive columns and three rows spanning a copy of P5 □ P3 after extra edges are deleted.",
+          "evidence": [
+            "witnesses/p14.txt",
+            "witnesses/p16.txt",
+            "reviews/physical-counts.md",
+            "reviews/progressions.md",
+            "reviews/finite.md"
+          ],
+          "evidence_roles": "The stored width-19 witness closes every horizontal row and has free vertical ends. Restriction retains the horizontal closing edges. The grid lower bound gives equality."
+        },
+        {
+          "quantifiers": "N=15.",
+          "graph": {
+            "horizontal_cycle_vertices": "19",
+            "vertical_factor": "path",
+            "vertical_vertices": "15",
+            "product_vertices": "285",
+            "horizontal_boundary": "periodic",
+            "vertical_boundary": "free"
+          },
+          "conclusion": "χ′st = 6",
+          "upper_bound": "Keep rows 1–15 of the height-16 witness, retaining all horizontal edges and deleting every outgoing vertical edge of row 15.",
+          "lower_bound": "Holub et al., Corollary 2 on the cylinder (also a subgraph of the torus), or Theorem 4 on the five consecutive columns and three rows spanning a copy of P5 □ P3 after extra edges are deleted.",
+          "evidence": [
+            "witnesses/p16.txt",
+            "witnesses/p14.txt",
+            "reviews/physical-counts.md",
+            "reviews/progressions.md",
+            "reviews/finite.md"
+          ],
+          "evidence_roles": "The stored width-19 witness closes every horizontal row and has free vertical ends. Restriction retains the horizontal closing edges. The grid lower bound gives equality."
+        },
+        {
+          "quantifiers": "N=16.",
+          "graph": {
+            "horizontal_cycle_vertices": "19",
+            "vertical_factor": "path",
+            "vertical_vertices": "16",
+            "product_vertices": "304",
+            "horizontal_boundary": "periodic",
+            "vertical_boundary": "free"
+          },
+          "conclusion": "χ′st = 6",
+          "upper_bound": "Use the full height-16 witness with its free last row.",
+          "lower_bound": "Holub et al., Corollary 2 on the cylinder (also a subgraph of the torus), or Theorem 4 on the five consecutive columns and three rows spanning a copy of P5 □ P3 after extra edges are deleted.",
+          "evidence": [
+            "witnesses/p16.txt",
+            "witnesses/p14.txt",
+            "reviews/physical-counts.md",
+            "reviews/progressions.md",
+            "reviews/finite.md"
+          ],
+          "evidence_roles": "The stored width-19 witness closes every horizontal row and has free vertical ends. Restriction retains the horizontal closing edges. The grid lower bound gives equality."
+        }
+      ],
+      "paper_location": "Proposition 5, §4",
+      "evidence": [
+        "witnesses/p14.txt",
+        "witnesses/p16.txt",
+        "reviews/physical-counts.md"
+      ],
+      "verification_reports": [
+        "reviews/progressions.md",
+        "reviews/finite.md"
+      ],
+      "verdict": "The progression report checks the 14-row witness. Item (5) of the finite verification confirms the 16-row witness range. Its conditional height-17 verdict supplies no lower bound here."
+    },
+    {
+      "id": "nineteen-periodic",
+      "statement": "For every integer n ≥ 3, C19 □ C_n has no star edge-coloring with at most six colors and its index is 7.",
+      "rows": [
+        {
+          "quantifiers": "n=3.",
+          "graph": {
+            "horizontal_cycle_vertices": "19",
+            "vertical_factor": "cycle",
+            "vertical_vertices": "3",
+            "product_vertices": "57",
+            "horizontal_boundary": "periodic",
+            "vertical_boundary": "periodic"
+          },
+          "conclusion": "No six-coloring, χ′st = 7.",
+          "upper_bound": "Theorem 11 on the two cycles in nondecreasing order (exchange factors if n<19).",
+          "lower_bound": "Direct original-edge CNF for C19 □ C3 and its accepted LRAT. The closed-walk argument also covers this height.",
+          "evidence": [
+            "windows/results.json",
+            "windows/grid.py",
+            "windows/certificates.tar.gz",
+            "stars/counts.json",
+            "stars/proofs.tar.gz",
+            "reviews/windows.md",
+            "reviews/stars.md"
+          ]
+        },
+        {
+          "quantifiers": "Every integer n ≥ 4.",
+          "graph": {
+            "horizontal_cycle_vertices": "19",
+            "vertical_factor": "cycle",
+            "vertical_vertices": "n",
+            "product_vertices": "19 × n",
+            "horizontal_boundary": "periodic",
+            "vertical_boundary": "periodic"
+          },
+          "conclusion": "No six-coloring, χ′st = 7.",
+          "upper_bound": "Theorem 11 on the two cycles in nondecreasing order (exchange factors if n<19).",
+          "lower_bound": "Any torus coloring lifts to the grid and yields a closed directed walk through overlapping five-row bands. The complete necessary band graph has no directed cycle.",
+          "evidence": [
+            "windows/results.json",
+            "windows/band-audit.json",
+            "windows/certificates.tar.gz",
+            "stars/counts.json",
+            "stars/proofs.tar.gz",
+            "reviews/windows.md",
+            "reviews/stars.md"
+          ]
+        }
+      ],
+      "proof_steps": [
+        {
+          "scope": "C19 □ C3 only",
+          "argument": "The direct coloring formula has the two periodic seams and a checked empty clause.",
+          "evidence": [
+            "windows/grid.py",
+            "windows/results.json",
+            "windows/certificates.tar.gz",
+            "stars/counts.json",
+            "stars/proofs.tar.gz",
+            "reviews/windows.md",
+            "reviews/stars.md"
+          ]
+        },
+        {
+          "scope": "Every periodic height, including 3",
+          "argument": "The pullback preserves the star condition. Extension-preserving pruning and color transport on 19-column rings leave 332 necessary windows. Enumeration and an independent trace yield 25,878 valid five-row bands. Their four-row overlaps define 39,140 vertices and 25,878 arcs. Any periodic coloring gives a nonempty closed directed walk. Topological deletion exhausts the vertices. The equivalent successor CNF is refuted.",
+          "evidence": [
+            "windows/band-audit.json",
+            "windows/results.json",
+            "windows/certificates.tar.gz",
+            "stars/counts.json",
+            "stars/proofs.tar.gz",
+            "reviews/windows.md",
+            "reviews/stars.md"
+          ]
+        }
+      ],
+      "paper_location": "Theorem 6, §5",
+      "evidence": [
+        "windows/results.json",
+        "windows/certificates.tar.gz",
+        "stars/counts.json",
+        "stars/proofs.tar.gz"
+      ],
+      "verification_reports": [
+        "reviews/windows.md",
+        "reviews/stars.md"
+      ],
+      "verdict": "Both blind reports exclude all periodic heights independently, by the window graph and the vertex-star graph respectively. Theorem 11 of Holub et al. supplies seven colours."
+    },
+    {
+      "id": "nineteen-free",
+      "statement": "There exists an integer N₀ ≥ 3 such that for every N ≥ N₀ the free cylinder C19 □ P_N has no six-coloring and has index 7.",
+      "depends_on": [
+        "nineteen-periodic",
+        "nineteen-short"
+      ],
+      "rows": [
+        {
+          "quantifiers": "For some integer N₀ ≥ 3, every integer N ≥ N₀.",
+          "graph": {
+            "horizontal_cycle_vertices": "19",
+            "vertical_factor": "path",
+            "vertical_vertices": "N",
+            "product_vertices": "19 × N",
+            "horizontal_boundary": "periodic",
+            "vertical_boundary": "free"
+          },
+          "conclusion": "χ′st = 7",
+          "upper_bound": "Holub et al., Theorem 11 on C_m □ C_t for t=max(m,height). By Observation 1 keep exactly the required consecutive rows and the path edges, dropping the vertical seam when t=height.",
+          "lower_bound": "Sufficiently many interior rows force repeated states, hence a periodic coloring at width 19. The band overlap graph excludes every such torus.",
+          "evidence": [
+            "windows/results.json",
+            "windows/band-audit.json",
+            "stars/counts.json",
+            "witnesses/p16.txt",
+            "reviews/windows.md",
+            "reviews/stars.md"
+          ]
+        },
+        {
+          "quantifiers": "N_min = least integer N ≥ 3 at which six colors are impossible.",
+          "graph": {
+            "horizontal_cycle_vertices": "19",
+            "vertical_factor": "path",
+            "vertical_vertices": "N_min",
+            "product_vertices": "19 × N_min",
+            "horizontal_boundary": "periodic",
+            "vertical_boundary": "free"
+          },
+          "conclusion": "The first impossible height is unknown and satisfies 17 ≤ N_min ≤ 163.",
+          "upper_bound": "Existence of a sufficient N₀ bounds the least impossible height from above.",
+          "lower_bound": "The height-16 witness restricts to every shorter admissible height. Restriction of any taller free coloring to consecutive rows preserves every star constraint. Thus impossibility is upward closed and N_min ≥ 17.",
+          "evidence": [
+            "windows/results.json",
+            "witnesses/p16.txt",
+            "stars/counts.json",
+            "reviews/windows.md",
+            "reviews/stars.md"
+          ]
+        }
+      ],
+      "proof_steps": [
+        {
+          "scope": "Numerical note from the window-margin calculation alone",
+          "argument": "A synchronous deletion generation needs one more row of margin. Local patch construction and horizontal transport alone need no additional vertical margin. The local rounds 0+1+10+44+3=58 and the post-transport rounds 7+10+1 give 76 at each end. Each remaining five-row band belongs to the graph, hence at most six bands can follow successively. At 163 rows there would be seven. This is a counting implication from the saved graph and pruning log.",
+          "evidence": [
+            "windows/results.json",
+            "windows/band-audit.json",
+            "windows/graph_check.py",
+            "stars/counts.json",
+            "witnesses/p16.txt",
+            "reviews/windows.md",
+            "reviews/stars.md"
+          ]
+        },
+        {
+          "scope": "Independent qualitative bound",
+          "argument": "More interior rows than row orbits force a return up to a color permutation and horizontal translation. Repeat the intervening segment through the order of this symmetry to obtain a forbidden torus. This gives the sufficient height 3 + ⌊(5¹⁹ − 5)·24¹⁹/(720·19)⌋.",
+          "evidence": [
+            "windows/results.json",
+            "stars/counts.json",
+            "witnesses/p16.txt",
+            "reviews/windows.md",
+            "reviews/stars.md"
+          ]
+        }
+      ],
+      "paper_location": "Theorem 7, §6",
+      "evidence": [
+        "windows/results.json",
+        "stars/counts.json",
+        "witnesses/p16.txt"
+      ],
+      "verification_reports": [
+        "reviews/windows.md",
+        "reviews/stars.md"
+      ],
+      "verdict": "Both blind reports exclude all sufficiently tall free cylinders. Only the window margins yield 163. The 16-row witness bounds the first impossible height from below; its value remains open in [17,163]. Theorem 11 gives seven colours by restriction."
+    },
+    {
+      "id": "optimal-threshold",
+      "statement": "For each fixed finite integer K₂ ≥ 3, the least nonnegative integer K₁ in Conjecture 1 is 20.",
+      "depends_on": [
+        "nineteen-free",
+        "cylinder-upper"
+      ],
+      "rows": [
+        {
+          "quantifiers": "Fix a finite integer K₂ ≥ 3. For each nonnegative integer K₁ ≤ 19 take m=19 and N=max(K₂,N₀), using a sufficient height from either width-19 argument.",
+          "graph": {
+            "horizontal_cycle_vertices": "19",
+            "vertical_factor": "path",
+            "vertical_vertices": "N",
+            "product_vertices": "19 × N",
+            "horizontal_boundary": "periodic",
+            "vertical_boundary": "free"
+          },
+          "conclusion": "χ′st = 7 at an allowed pair, hence K₁ ≥ 20.",
+          "upper_bound": "Holub et al., Theorem 11 on C_m □ C_t for t=max(m,height). By Observation 1 keep exactly the required consecutive rows and the path edges, dropping the vertical seam when t=height.",
+          "lower_bound": "N≥N₀ places the counterexample in the range of nineteen-free, and m≥K₁, N≥K₂.",
+          "evidence": [
+            "windows/results.json",
+            "stars/counts.json",
+            "formal/Upper20.lean",
+            "formal/build-record.txt",
+            "reviews/progressions.md",
+            "reviews/windows.md",
+            "reviews/stars.md"
+          ],
+          "evidence_roles": "Each free-cylinder obstruction supplies its own sufficient height. Holub et al., Theorem 11 and restriction supply the upper bound of seven."
+        },
+        {
+          "quantifiers": "For this same finite integer K₂ ≥ 3, take any integers m ≥ 20 and N ≥ K₂.",
+          "graph": {
+            "horizontal_cycle_vertices": "m",
+            "vertical_factor": "path",
+            "vertical_vertices": "N",
+            "product_vertices": "m × N",
+            "horizontal_boundary": "periodic",
+            "vertical_boundary": "free"
+          },
+          "conclusion": "χ′st = 6 for the entire quadrant, hence K₁=20 is attained.",
+          "upper_bound": "Apply cylinder-upper since N ≥ K₂ ≥ 3.",
+          "lower_bound": "Holub et al., Corollary 2 on the cylinder (also a subgraph of the torus), or Theorem 4 on the five consecutive columns and three rows spanning a copy of P5 □ P3 after extra edges are deleted.",
+          "evidence": [
+            "windows/results.json",
+            "stars/counts.json",
+            "formal/Upper20.lean",
+            "formal/build-record.txt",
+            "reviews/progressions.md",
+            "reviews/windows.md",
+            "reviews/stars.md"
+          ],
+          "evidence_roles": "The four residue classes and the Lean construction supply the upper bound of six. The published grid lower bound gives equality."
+        }
+      ],
+      "paper_location": "Corollary 8, §6",
+      "evidence": [
+        "windows/results.json",
+        "stars/counts.json",
+        "formal/Upper20.lean",
+        "formal/build-record.txt",
+        "formal/acceptance.json"
+      ],
+      "verification_reports": [
+        "reviews/progressions.md",
+        "reviews/windows.md",
+        "reviews/stars.md"
+      ],
+      "verdict": "Each blind report gives its own sufficient height at width 19, forcing K₁ ≥ 20. For the same fixed K₂ the four progressions and Lean upper bound cover every width from 20. The grid lower bound gives equality."
+    }
+  ],
+  "recurrence_formula": "A nonempty set of vertices in the finite vertical band graph in which each selected vertex has at least one successor in the set. Its variables represent four-row states, not colors of individual cylinder edges."
+}

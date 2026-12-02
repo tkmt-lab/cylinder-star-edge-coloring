@@ -1,0 +1,21 @@
+{
+  "title": "The sharp circumference threshold for six-colour star edge-colourings of cylindrical grids",
+  "version": "1.0.0",
+  "publication_date": "2026-12-03",
+  "upload_type": "publication",
+  "publication_type": "article",
+  "creators": [
+    {
+      "name": "Takimoto, Tatsuhiko"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/tkmt-lab/cylinder-star-edge-coloring",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>A star edge-colouring is a proper edge-colouring in which every simple four-edge path and every four-cycle uses at least three colours. Every cylinder C_m □ P_n of circumference m at least 20 and height n at least 3 has star chromatic index six, and for every m at least 20 the torus C_m □ C_12 has index six, so Conjecture 2 of Holub et al. admits K=20 with the common height 12. At circumference 11 the index is 6 for heights 3–8 and 7 from height 9. At circumference 19 the cylinder has index 6 for heights 3 through 16, for every n at least 3 the torus C_19 □ C_n has index 7, and every sufficiently tall free cylinder C_19 □ P_N has index 7. Hence for each fixed finite integer K_2 at least 3, the least nonnegative integer K_1 in Conjecture 1 is 20. According to the author's external verification record, the first four columns of an earlier ProbXiv six-colouring at height 12 and width 13 close to a six-colouring; the paper cites this material and states the compatibility condition of Lemma 2 of Holub et al. under which it covers every width from 36. The first impossible free height at circumference 19 (between 17 and 163 inclusive), all-height torus classifications at other circumferences, Conjecture 3 and priority over the published literature are outside the claims.</p><p>Tatsuhiko Takimoto takes responsibility for the text and its mathematical claims. AI tools assisted with implementation and checking of the finite computations, and an AI-assisted search found colourings at heights 15 and 16 for circumference 19. Claude reviewed the scope of the width-19 conclusion. Codex drafted and revised the manuscript, generated its tables and tested the reproduction commands.</p><p>Licences: the article text and data are under CC BY 4.0; code is under Apache-2.0 (see LICENSE).</p>"
+}

@@ -1,0 +1,22 @@
+{
+  "additions": 27992022,
+  "case_sha256_mismatch": 0,
+  "deletions": 2279,
+  "duplicate_j": 0,
+  "empty_id": 28044583,
+  "implication_clauses": 25069,
+  "joined_sha256": {
+    "free9.cnf": "84a1993e49fac932b624a250bbecafe9429fad49a61a829606c66c2dd6f9c8d0",
+    "free9.lrat": "ab43c4b4d357f2832192e830f44f2a71c48940354d158b81bc4b499730594ce1"
+  },
+  "lean_checked": 13,
+  "lean_unchecked": 2266,
+  "missing_cake_accepted_links": 0,
+  "missing_independent_links": 0,
+  "missing_j": 0,
+  "part_sha256_mismatch": 0,
+  "rep_blocks_stdout_sha256": "c90b0fa704e18615cc521f868c2c6b7959a9ca84b17588e7ca741a63ed1662e8",
+  "rows": 2279,
+  "selector_clause_mismatch": 0,
+  "word_mismatch": 0
+}

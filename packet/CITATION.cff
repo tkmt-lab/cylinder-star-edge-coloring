@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript."
+type: software
+title: "The sharp circumference threshold for six-colour star edge-colourings of cylindrical grids"
+authors:
+  - family-names: Takimoto
+    given-names: Tatsuhiko
+preferred-citation:
+  type: unpublished
+  title: "The sharp circumference threshold for six-colour star edge-colourings of cylindrical grids"
+  authors:
+    - family-names: Takimoto
+      given-names: Tatsuhiko

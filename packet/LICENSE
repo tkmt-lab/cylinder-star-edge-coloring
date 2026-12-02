@@ -1,0 +1,11 @@
+Tatsuhiko Takimoto, 2026
+
+Original manuscript, documentation and verification data: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/legalcode . Cite the author and manuscript title, link the license and identify changes.
+
+Original source code, including Lean declarations and proof scripts: Apache License, Version 2.0. See tools/Apache-2.0.txt.
+
+tools/cake_lpr is the cake_lpr Linux x86-64 checker. Its upstream copyright holders and redistribution terms appear in tools/LICENSE.cake_lpr. They govern that binary.
+
+The PDF embeds subsets of Latin Modern (B. Jackowski and J. M. Nowacki, GUST Font License) and MSAM10 (American Mathematical Society, 1997, 2009, SIL Open Font License 1.1). Those fonts retain their respective terms. See https://www.gust.org.pl/projects/e-foundry/licenses and https://openfontlicense.org/open-font-license-official-text/ .
+
+Holub et al., Star Edge-Coloring of Square Grids, is cited as prior work. The paper and its illustrations remain with their respective rights holders. The height-eight example at circumference eleven is referenced by figure number.

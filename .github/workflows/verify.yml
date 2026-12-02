@@ -1,0 +1,67 @@
+name: Reproduce the packet
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+# The fourteen commands of packet/VERIFY.md, split over two jobs by the
+# environments that VERIFY.md names: the byte-identical typesetting needs
+# Debian 13 pdfTeX 1.40.26 and the Debian system Python with pikepdf and
+# fontTools; the replays need x86-64 Linux, Python 3.12 with NumPy and GNU C++17.
+jobs:
+  typeset:
+    runs-on: ubuntu-latest
+    container: debian:13
+    timeout-minutes: 60
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - name: Install tools
+        run: |
+          apt-get update
+          apt-get install -y --no-install-recommends git ca-certificates coreutils python3 python3-pikepdf python3-fonttools texlive-base texlive-latex-base texlive-latex-recommended texlive-fonts-recommended lmodern poppler-utils
+      - uses: actions/checkout@v4
+      - name: Manifest, tables and PDF (packet/VERIFY.md commands 1-8 and 14)
+        working-directory: packet
+        shell: bash
+        run: |
+          set -eu
+          python3 -B verify_manifest.py
+          work=$(mktemp -d)
+          cp -R . "$work/regenerated"
+          python3 -B "$work/regenerated/tables.py" --write
+          cmp paper.tex "$work/regenerated/paper.tex"
+          sh "$work/regenerated/build.sh" "$work/typeset"
+          cmp paper.pdf "$work/typeset/paper.pdf"
+          python3 -B verify_manifest.py
+
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install NumPy for the system Python 3.12
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends python3-numpy
+          python3 -c 'import sys, numpy; assert sys.version_info[:2] == (3, 12), sys.version; print(sys.version, numpy.__version__)'
+          g++ --version | head -n 1
+      - name: Replays and Lean receipt (packet/VERIFY.md commands 1-2 and 9-14)
+        working-directory: packet
+        shell: bash
+        run: |
+          set -eu
+          python3 -B verify_manifest.py
+          python3 -B replay.py
+          python3 -B windows/enumerate.py
+          python3 -B stars/enumerate.py
+          python3 -B stars/replay.py
+          python3 -B formal/verify_receipt.py
+          python3 -B verify_manifest.py
+      - name: Require a clean checkout
+        run: test -z "$(git status --porcelain --untracked-files=all)"

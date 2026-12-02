@@ -1,0 +1,17 @@
+{
+  "cake_first": {
+    "rc": 1,
+    "stdout": "",
+    "stderr": "CakeML heap space exhausted.\n"
+  },
+  "cake_accepted": {
+    "rc": 0,
+    "stdout": "s VERIFIED UNSAT\n",
+    "stderr": ""
+  },
+  "independent": {
+    "rc": 0,
+    "stdout": "{\"checker\":\"independent-ascii-RUP-native\",\"empty_clause_id\":28044583,\"additions\":27992022}\n",
+    "stderr": ""
+  }
+}

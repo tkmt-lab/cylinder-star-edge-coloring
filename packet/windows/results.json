@@ -1,0 +1,119 @@
+{
+  "local_and_band_log": [
+    "3x3 2626 -> 2626 rounds 0",
+    "4x3 81644 -> 72840 rounds 1",
+    "4x4 1281264 -> 249390 rounds 10",
+    "5x4 2345878 -> 62016 rounds 44",
+    "5x5 22594 -> 20650 rounds 3",
+    "tuple 0/0 period 19 nodes 12270 words 20650 -> 10054",
+    "5x5 10054 -> 8682 rounds 4",
+    "tuple 0/0 period 19 nodes 3578 words 8682 -> 8606",
+    "5x5 8606 -> 8410 rounds 3",
+    "tuple 0/0 period 19 nodes 3440 words 8410 -> 8410",
+    "5x5 8410 -> 8410 rounds 0",
+    "tuple 1/0 period 19 nodes 3440 words 8410 -> 5066",
+    "5x5 5066 -> 414 rounds 10",
+    "tuple 1/0 period 19 nodes 250 words 414 -> 350",
+    "5x5 350 -> 350 rounds 0",
+    "tuple 1/0 period 19 nodes 190 words 350 -> 350",
+    "5x5 350 -> 350 rounds 0",
+    "tuple 2/0 period 19 nodes 190 words 350 -> 333",
+    "5x5 333 -> 332 rounds 1",
+    "tuple 2/0 period 19 nodes 180 words 332 -> 332",
+    "5x5 332 -> 332 rounds 0",
+    "full rings 19x5 25878",
+    "vertical 25878 -> 5700",
+    "vertical 5700 -> 912",
+    "vertical 912 -> 0"
+  ],
+  "graph_check": [
+    "4-row states 39140 distinct arcs 25878 topologically removed 39140",
+    "longest path in bands 6"
+  ],
+  "bounds": {
+    "margin_each_end": 76,
+    "longest_path": 6,
+    "N0": 163
+  },
+  "proofs": {
+    "t3": {
+      "solver_exit": 20,
+      "cake_exit": 0,
+      "cake": "s VERIFIED UNSAT",
+      "rup_additions": 2154
+    },
+    "recurrence": {
+      "solver_exit": 20,
+      "cake_exit": 0,
+      "cake": "s VERIFIED UNSAT",
+      "rup_additions": 25879
+    },
+    "truncated": {
+      "rejected": "no empty clause"
+    },
+    "wrong_hint": {
+      "rejected": "invalid RUP reference"
+    }
+  },
+  "controls": {
+    "coloring_file_sha256": "666061e07d32e2ebbc8771cb17bb8f71b638b1766d6007c44a7ce0913e65ef42",
+    "square_assignments": 1296,
+    "square_orbits": 3,
+    "six_column_period": "accepted",
+    "false_one_column_period": "rejected"
+  },
+  "output_bytes_and_sha256": {
+    "p44.words": [
+      6234750,
+      "f4abd0a557a3942c60d1126765c8f63408ecc95427e7a7cdebe29cb2c1ca8d82"
+    ],
+    "p54.words": [
+      1984512,
+      "89601f547fe438eb1c0010ff67df2dccc8591283a271243b45b7fde29366f6e4"
+    ],
+    "p55.words": [
+      846650,
+      "0d85c846807fc6349f21c3cdc4d15930262f34b4a82f2d9c36d4ac5f64ec2242"
+    ],
+    "b0.words": [
+      344810,
+      "064a1648752b0807062c7add870f9eba041c75ad80bfa9a029559625f8386676"
+    ],
+    "b1.words": [
+      14350,
+      "5f834af28bb8794e9e2eadf9137bc223fd7e83129bf1f2a24d10f63ecf14d0f6"
+    ],
+    "b2.words": [
+      13612,
+      "dc087160170624519942229553e2271ed196af6fa13a755fabc24702ce47b460"
+    ],
+    "rings.words": [
+      4451016,
+      "dff576e473b229be169d7873cb0f219ea7d570088f01193f151f24528b5c4bcc"
+    ],
+    "final.words": [
+      0,
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    ],
+    "t3.cnf": [
+      153630,
+      "4ccdc0a17b85a1f9512b04c635b7165c20e22d0b72958ee2a20b1f8284326c6e"
+    ],
+    "t3.lrat": [
+      383112,
+      "9abe6940b7741fba6187f55a8f377eb58f165413776992a5b95830893219321e"
+    ],
+    "recurrence.cnf": [
+      712526,
+      "8380b0a27df3ea49188b9dba389628b37163e5732b7ef22fff2715cffa1144ce"
+    ],
+    "recurrence.lrat": [
+      1135302,
+      "feb4cec031d31787e74ff0d44a112a91169a84d48c301038da052c87aa20ff22"
+    ],
+    "known_bands.words": [
+      55,
+      "94140297185fded0c85d93fe0d176b9cbce9990e040d1f264816a9a4f85b30ab"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Cite the article for the mathematical claims and this repository for the computational evidence."
+type: software
+title: "The sharp circumference threshold for six-colour star edge-colourings of cylindrical grids"
+version: "1.0.0"
+date-released: "2026-12-03"
+license: Apache-2.0
+authors:
+  - family-names: Takimoto
+    given-names: Tatsuhiko
+repository-code: "https://github.com/tkmt-lab/cylinder-star-edge-coloring"
+preferred-citation:
+  type: article
+  title: "The sharp circumference threshold for six-colour star edge-colourings of cylindrical grids"
+  authors:
+    - family-names: Takimoto
+      given-names: Tatsuhiko
+  year: 2026
+  license: CC-BY-4.0
+  url: "https://github.com/tkmt-lab/cylinder-star-edge-coloring"

@@ -1,0 +1,13 @@
+inner4.txt 4 12 C V E P5 C4 48 96 2352 60 colors [0, 1, 2, 3, 4, 5] PASS
+outer23.txt 23 12 C V E P5 C4 276 552 13800 276 colors [0, 1, 2, 3, 4, 5] PASS
+glued-31.txt 31 12 C V E P5 C4 372 744 18600 372 colors [0, 1, 2, 3, 4, 5] PASS
+glued-35.txt 35 12 C V E P5 C4 420 840 21000 420 colors [0, 1, 2, 3, 4, 5] PASS
+exact-free-14.txt 19 14 P V E P5 C4 266 513 11590 247 colors [0, 1, 2, 3, 4, 5] PASS
+C11xP8.txt 11 8 P V E P5 C4 88 165 3410 77 colors [0, 1, 2, 3, 4, 5] PASS
+included at columns 0..3 with incoming seam PASS
+literal gluing k=2,3 PASS
+rejected damaged witness proper at 0
+rejected damaged witness palette
+rejected proper damaged C11xP8 0 0 3 P5 (2, 1, 0, 11, 21)
+rejected proper two-color control P5 (0, 1, 2, 3, 4)
+rejected proper two-color control C4 (0, 1, 2, 3, 0)

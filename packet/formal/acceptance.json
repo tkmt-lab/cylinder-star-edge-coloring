@@ -1,0 +1,53 @@
+{
+  "compiler": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "exit": 0,
+  "script_sha256": "d776667b98a3b7502109b204ef6aa6a33dcc66a79af17053305ca2f06ecfbd70",
+  "modules": {
+    "Blocks": {
+      "source_sha256": "e50b7b93f7eb75f84173343909f874e33170c1a9ff473dfa552c8a4db8715056",
+      "olean_bytes": 507232,
+      "olean_sha256": "c9b9c20c278160ced8f713ace5b73332de1b040f1e518f231e6ce48289016cda"
+    },
+    "Grid": {
+      "source_sha256": "2fac6e195c05a67660361394235f39a9baabf054038d5f62c7fadd1995978508",
+      "olean_bytes": 1266240,
+      "olean_sha256": "bdeb6c37af4b81bcccfba66e393fc3787f2a633c38c2677b0f7b82fbd1deab8a"
+    },
+    "Statements": {
+      "source_sha256": "4a7fd60d10b1a6a0590c308091d44ba9decfc7d96bf064555745d2e62bc672ac",
+      "olean_bytes": 20520,
+      "olean_sha256": "ca95d5adfbc2cbf58707ae622e0821302324d2943849468f7f0df31782c174f0"
+    },
+    "Tables": {
+      "source_sha256": "6f983ad73d463be4aac0594e2bb7f43c43679a3c102e18c3b0b1caf451824188",
+      "olean_bytes": 430240,
+      "olean_sha256": "99feedc1b7ba7e4b8926cef4b21ae175fcde1a1d1fd5f2e36a33c82c67878379"
+    },
+    "Upper": {
+      "source_sha256": "d4e731beefae49c861c25f7702e361b2ed7e8bf0028fa90402618ff4e0069397",
+      "olean_bytes": 638928,
+      "olean_sha256": "c033d33dbf49bb53afbf2d83b9ebbd276e65fdfdfa02cd3f634e99afe23aed23"
+    },
+    "Upper20": {
+      "source_sha256": "aca47213149abb2fbe0335e88a2624d4836f3248b5e49302bbaa332cb0cd3612",
+      "olean_bytes": 424080,
+      "olean_sha256": "46392914c1619515c67bdec8d72a982a6d8f52b3e1fc38e16fc647ea0617e52d"
+    },
+    "Upper20Certificates": {
+      "source_sha256": "9feac80cb3de6c08329022fa556be05476b6cfa23d69cab5e43387e52055ae3f",
+      "olean_bytes": 140232,
+      "olean_sha256": "f9a15049a4e003d2b2c0b75446ece7a7ff0eeb9ca6e55e352ea7d826a3fd2e18"
+    },
+    "Upper20Tables": {
+      "source_sha256": "2469d6e289d4fb3c5bfe83909b47fd52cb410738eb55e7e4d47ab01fce2b4333",
+      "olean_bytes": 3295424,
+      "olean_sha256": "95c6f6528c3235035c06f9d5262fb593b4ea5384371946988a594bf050421e1a"
+    },
+    "Witness": {
+      "source_sha256": "44378d3b15313c72aef64259a78614b111b3a467f5f1491d6a0617267f6f3c15",
+      "olean_bytes": 349768,
+      "olean_sha256": "eb6f4eeedef0aa1296c94d1dd1144345fac6a55b6bb5497848e67101660010cc"
+    }
+  },
+  "stdout": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)\n'CylinderGrid.witness_includes' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CylinderGrid.cyclic_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CylinderGrid.sum_torus_six' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CylinderGrid.torus_six' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CylinderGrid.repeat_height' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CylinderGrid.sum_cylinder_six' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CylinderGrid.cylinder_six' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CylinderGrid.cylinder_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CylinderGrid.torus_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\nupper_ge20 : ∀ (m : Nat), 20 ≤ m → Colorable (Torus m 12) 6 ∧ ∀ (n : Nat), 3 ≤ n → Colorable (Cylinder m n) 6\n'CylinderGrid.Upper20.upper_ge20' depends on axioms: [propext, Classical.choice, Quot.sound]\ncylinder23 : ∀ (n : Nat), 3 ≤ n → Colorable (Cylinder 23 n) 6\n'CylinderGrid.Upper20.cylinder23' depends on axioms: [propext, Classical.choice, Quot.sound]\ncylinder31 : ∀ (n : Nat), 3 ≤ n → Colorable (Cylinder 31 n) 6\n'CylinderGrid.Upper20.cylinder31' depends on axioms: [propext, Classical.choice, Quot.sound]\ncylinder35 : ∀ (n : Nat), 3 ≤ n → Colorable (Cylinder 35 n) 6\n'CylinderGrid.Upper20.cylinder35' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

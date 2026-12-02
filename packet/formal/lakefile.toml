@@ -1,0 +1,8 @@
+name = "cylinder"
+version = "1.0.0"
+defaultTargets = ["Paper"]
+moreLeanArgs = ["-j1", "-M", "3000"]
+[[lean_lib]]
+name = "Paper"
+roots = ["Upper20", "Statements"]
+globs = ["Grid", "Tables", "Witness", "Blocks", "Upper", "Upper20Tables", "Upper20Certificates", "Upper20", "Statements"]
